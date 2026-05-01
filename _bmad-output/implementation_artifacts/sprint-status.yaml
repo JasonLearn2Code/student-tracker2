@@ -1,0 +1,140 @@
+# generated: 2026-04-30
+# last_updated: 2026-04-30
+# project: student-tracker
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: implementation_artifacts
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+
+generated: 2026-04-30
+last_updated: 2026-04-30
+project: student-tracker
+project_key: NOKEY
+tracking_system: file-system
+story_location: implementation_artifacts
+
+development_status:
+  # Epic 1: Authentication & User Management
+  epic-1: done
+  1-1-admin-tao-nguoi-dung-voi-vai-tro: done
+  1-2-nguoi-dung-dang-nhap: done
+  1-3-nguoi-dung-dang-xuat: done
+  1-4-nguoi-dung-xem-profile: done
+  1-5-nguoi-dung-doi-mat-khau: done
+  1-6-nguoi-dung-reset-mat-khau-khi-quen: done
+  epic-1-retrospective: optional
+
+  # Epic 2: Family & Student Management
+epic-2: done
+  2-8-admin-import-hoc-vien-tu-excel: done
+  epic-2-retrospective: optional
+
+  # Epic 3: Program & Group Management
+  epic-3: in-progress
+  3-1-gia-dinh-tao-chuong-trinh-hoc: backlog
+  3-2-gia-dinh-tao-sua-xoa-chu-de-trong-chuong-trinh: backlog
+  3-3-gia-dinh-tao-nhom-hoc: backlog
+  3-4-gia-dinh-gan-hoc-vien-vao-nhom: backlog
+  3-5-gia-dinh-chuyen-hoc-vien-sang-nhom-khac: backlog
+  epic-3-retrospective: optional
+
+  # Epic 4: Session Scheduling
+  epic-4: done
+  4-1-gia-dinh-tao-lich-hoc: done
+  4-2-gia-dinh-gan-nguoi-chia-se-vao-lich-hoc: done
+  4-3-nguoi-dung-xem-lich-hoc: done
+  4-4-gia-dinh-sua-xoa-lich-hoc: done
+  epic-4-retrospective: optional
+
+  # Epic 5: Care Team Scheduling
+  epic-5: done
+  5-1-kip-cham-soc-tao-lich-cham-soc: done
+  5-2-kip-cham-soc-xem-lich-cham-soc-tiep-theo: done
+  5-3-kip-cham-soc-sua-xoa-lich-cham-soc: done
+  epic-5-retrospective: optional
+
+  # Epic 6: Session Preparation
+  epic-5: done
+  5-1-kip-cham-soc-tao-lich-cham-soc: done
+  5-2-kip-cham-soc-xem-lich-cham-soc-tiep-theo: done
+  5-3-kip-cham-soc-sua-xoa-lich-cham-soc: done
+  epic-5-retrospective: optional
+
+  # Epic 6: Session Preparation
+  epic-6: done
+  6-1-nguoi-chia-se-xem-buoi-hoc-tiep-theo-va-chuan-bi: done
+  6-2-nguoi-chia-se-xem-lich-su-danh-gia-hoc-vien: done
+  6-3-kip-cham-soc-xem-buoi-cham-soc-tiep-theo-va-chuan-bi: done
+  6-4-kip-cham-soc-xem-lich-su-danh-gia-hoc-vien: done
+  epic-6-retrospective: optional
+
+  # Epic 7: Attendance & Assessment
+  epic-7: done
+  7-1-gia-dinh-diem-danh-sau-buoi-hoc: done
+  7-2-nguoi-chia-se-danh-gia-hoc-vien-sau-buoi-hoc: done
+  7-3-nguoi-chia-se-sua-xoa-danh-gia: done
+  7-4-admin-gia-dinh-nguoi-chia-se-xem-diem-danh: done
+  7-5-kip-cham-soc-diem-danh-va-danh-gia-sau-buoi-cham-soc: done
+  7-6-kip-cham-soc-sua-xoa-danh-gia: done
+  epic-7-retrospective: optional
+
+  # Epic 8: Reports & Analytics
+  epic-8: done
+  8-1-gia-dinh-xem-bao-cao-hoc-vien-vang: done
+  8-2-gia-dinh-tao-lich-bu-cho-hoc-vien-vang: done
+  8-3-gia-dinh-xem-bao-cao-he-thong-tam-dao: done
+  8-4-gia-dinh-export-bao-cao-ra-excel: done
+  8-5-gia-dinh-xem-bao-cao-hoc-vien-du-buit: done
+  8-6-gia-dinh-tao-nhom-moi-tu-hoc-vien-du-dieu-kien: done
+  epic-8-retrospective: optional
+
+  # Epic 9: Admin & Security
+  epic-9: done
+  9-1-admin-xem-lich-su-hoat-dong-audit-trail: done
+  9-2-system-hien-thi-confirmation-truoc-khi-xoa: done
+  9-3-soft-delete-thay-vi-hard-delete: done
+  epic-9-retrospective: optional
+
+  # Epic 10: UX & Design System
+  epic-10: done
+  10-1-trien-khai-design-system-colors-typography-spacing: done
+  10-2-trien-khai-reusable-ui-components: done
+  10-3-trien-khai-confirmation-dialog-component: done
+  10-4-trien-khai-statusmessage-va-emptystate-components: done
+  10-5-trien-khai-responsive-design-375px: done
+  10-6-trien-khai-evaluation-va-attendance-form-ux: done
+  epic-10-retrospective: optional
+  9-2-system-hien-thi-confirmation-truoc-khi-xoa: backlog
+  9-3-soft-delete-thay-vi-hard-delete: backlog
+  epic-9-retrospective: optional
+
+  # Epic 10: UX & Design System
+  epic-10: backlog
+  10-1-trien-khai-design-system-colors-typography-spacing: backlog
+  10-2-trien-khai-reusable-ui-components: backlog
+  10-3-trien-khai-confirmation-dialog-component: backlog
+  10-4-trien-khai-statusmessage-va-emptystate-components: backlog
+  10-5-trien-khai-responsive-design-375px: backlog
+  10-6-trien-khai-evaluation-va-attendance-form-ux: backlog
+  epic-10-retrospective: optional
