@@ -1,5 +1,5 @@
 # generated: 2026-04-30
-# last_updated: 2026-04-30
+# last_updated: 2026-05-01
 # project: student-tracker
 # project_key: NOKEY
 # tracking_system: file-system
@@ -28,7 +28,7 @@
 #   - done: Retrospective has been completed
 
 generated: 2026-04-30
-last_updated: 2026-04-30
+last_updated: 2026-05-01
 project: student-tracker
 project_key: NOKEY
 tracking_system: file-system
@@ -46,17 +46,17 @@ development_status:
   epic-1-retrospective: optional
 
   # Epic 2: Family & Student Management
-epic-2: done
+  epic-2: done
   2-8-admin-import-hoc-vien-tu-excel: done
   epic-2-retrospective: optional
 
   # Epic 3: Program & Group Management
-  epic-3: in-progress
-  3-1-gia-dinh-tao-chuong-trinh-hoc: backlog
-  3-2-gia-dinh-tao-sua-xoa-chu-de-trong-chuong-trinh: backlog
-  3-3-gia-dinh-tao-nhom-hoc: backlog
-  3-4-gia-dinh-gan-hoc-vien-vao-nhom: backlog
-  3-5-gia-dinh-chuyen-hoc-vien-sang-nhom-khac: backlog
+  epic-3: done
+  3-1-gia-dinh-tao-chuong-trinh-hoc: done
+  3-2-gia-dinh-tao-sua-xoa-chu-de-trong-chuong-trinh: done
+  3-3-gia-dinh-tao-nhom-hoc: done
+  3-4-gia-dinh-gan-hoc-vien-vao-nhom: done
+  3-5-gia-dinh-chuyen-hoc-vien-sang-nhom-khac: done
   epic-3-retrospective: optional
 
   # Epic 4: Session Scheduling
@@ -68,13 +68,6 @@ epic-2: done
   epic-4-retrospective: optional
 
   # Epic 5: Care Team Scheduling
-  epic-5: done
-  5-1-kip-cham-soc-tao-lich-cham-soc: done
-  5-2-kip-cham-soc-xem-lich-cham-soc-tiep-theo: done
-  5-3-kip-cham-soc-sua-xoa-lich-cham-soc: done
-  epic-5-retrospective: optional
-
-  # Epic 6: Session Preparation
   epic-5: done
   5-1-kip-cham-soc-tao-lich-cham-soc: done
   5-2-kip-cham-soc-xem-lich-cham-soc-tiep-theo: done
@@ -117,24 +110,11 @@ epic-2: done
   epic-9-retrospective: optional
 
   # Epic 10: UX & Design System
-  epic-10: done
-  10-1-trien-khai-design-system-colors-typography-spacing: done
-  10-2-trien-khai-reusable-ui-components: done
-  10-3-trien-khai-confirmation-dialog-component: done
-  10-4-trien-khai-statusmessage-va-emptystate-components: done
-  10-5-trien-khai-responsive-design-375px: done
-  10-6-trien-khai-evaluation-va-attendance-form-ux: done
-  epic-10-retrospective: optional
-  9-2-system-hien-thi-confirmation-truoc-khi-xoa: backlog
-  9-3-soft-delete-thay-vi-hard-delete: backlog
-  epic-9-retrospective: optional
-
-  # Epic 10: UX & Design System
-  epic-10: backlog
-  10-1-trien-khai-design-system-colors-typography-spacing: backlog
-  10-2-trien-khai-reusable-ui-components: backlog
+  epic-10: in-progress
+  10-1-trien-khai-design-system-colors-typography-spacing: ready-for-dev
+  10-2-trien-khai-reusable-ui-components: ready-for-dev
   10-3-trien-khai-confirmation-dialog-component: backlog
   10-4-trien-khai-statusmessage-va-emptystate-components: backlog
-  10-5-trien-khai-responsive-design-375px: backlog
+  10-5-trien-khai-responsive-design-375px: ready-for-dev
   10-6-trien-khai-evaluation-va-attendance-form-ux: backlog
   epic-10-retrospective: optional

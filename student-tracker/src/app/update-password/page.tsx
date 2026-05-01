@@ -14,18 +14,30 @@ export default function UpdatePasswordPage() {
   const [tokenValid, setTokenValid] = useState(false);
 
   useEffect(() => {
-    const hashParams = new URLSearchParams(window.location.hash.substring(1));
-    const accessToken = hashParams.get('access_token');
-    const type = hashParams.get('type');
+    const validateToken = async () => {
+      const { supabase } = await import('@/lib/supabase');
+      
+      const hashParams = new URLSearchParams(window.location.hash.substring(1));
+      const accessToken = hashParams.get('access_token');
+      const refreshToken = hashParams.get('refresh_token');
+      const type = hashParams.get('type');
+      
+      if (type === 'recovery' && accessToken) {
+        // Set session with the tokens from URL hash
+        const { error: sessionError } = await supabase.auth.setSession({
+          access_token: accessToken,
+          refresh_token: refreshToken || '',
+        });
+        
+        if (!sessionError) {
+          setTokenValid(true);
+        }
+      }
+      
+      setValidatingToken(false);
+    };
     
-    // Check if this is a password reset flow
-    if (type === 'recovery' && accessToken) {
-      // Supabase automatically sets the session from the hash
-      // We just need to verify the user is authenticated
-      setTokenValid(true);
-    }
-    
-    setValidatingToken(false);
+    validateToken();
   }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
